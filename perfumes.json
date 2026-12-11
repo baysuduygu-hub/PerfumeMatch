@@ -1,0 +1,3765 @@
+[
+  {
+    "id": 1,
+    "isim": "YSL Libre",
+    "marka": "Yves Saint Laurent",
+    "cinsiyet": "Kadın",
+    "tur": "EDP",
+    "puan": 4.8,
+    "resim": "images/libre.png",
+    "hissiyat":[
+    "Çiçek Bahçesi",
+    "Lüks",
+    "Yeni Duş Almış"
+],
+
+"kullanim":[
+    "Ofis",
+    "Date",
+    "Günlük"
+],
+
+"mevsimler":[
+    "İlkbahar",
+    "Sonbahar"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"yüksek",
+
+
+
+    "kokuProfili": {
+      "tatli": 4,
+      "ferah": 3,
+      "odunsu": 2,
+      "baharatli": 1
+    },
+
+    "fiyatlar": [
+      {
+        "site": "Sephora",
+        "fiyat": "5799 TL",
+        "link": "https://www.sephora.com.tr/"
+      },
+      {
+        "site": "Boyner",
+        "fiyat": "5650 TL",
+        "link": "https://www.boyner.com.tr/"
+      },
+      {
+        "site": "Trendyol",
+        "fiyat": "5420 TL",
+        "link": "https://www.trendyol.com/"
+      }
+    ],
+
+    "muadiller": [
+      {
+        "isim": "Zara Golden Decade",
+        "benzerlik": 92
+      },
+      {
+        "isim": "Bargello 709",
+        "benzerlik": 87
+      },
+      {
+        "isim":"MAD P114",
+        "benzerlik":90
+      }
+    ],
+
+    "notalar": {
+      "ust": ["Lavanta", "Mandalina", "Bergamot"],
+      "orta": ["Yasemin", "Portakal Çiçeği"],
+      "alt": ["Vanilya", "Amber", "Misk"]
+    }
+  },
+
+  {
+    "id": 2,
+    "isim": "Erba Pura",
+    "marka": "Xerjoff",
+    "cinsiyet": "Unisex",
+    "tur": "EDP",
+    "puan": 4.9,
+    "resim": "images/erba.png",
+
+    "hissiyat":[
+    "Meyvemsi",
+    "Lüks",
+    "Deniz Esintisi"
+],
+
+"kullanim":[
+    "Günlük",
+    "Tatil",
+    "Date"
+],
+
+"mevsimler":[
+    "İlkbahar",
+    "Yaz"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+    "kokuProfili": {
+      "tatli": 5,
+      "ferah": 4,
+      "odunsu": 1,
+      "baharatli": 1
+    },
+
+    "fiyatlar":[
+  {
+    "site":"Sephora",
+    "fiyat":"9499 TL",
+    "link":"https://www.sephora.com.tr/"
+  },
+  {
+    "site":"Beymen",
+    "fiyat":"9299 TL",
+    "link":"https://www.beymen.com/"
+  },
+  {
+    "site":"Trendyol",
+    "fiyat":"8999 TL",
+    "link":"https://www.trendyol.com/"
+  }
+],
+
+"muadiller":[
+  {
+    "isim":"Bargello 685",
+    "benzerlik":88
+  },
+  {
+    "isim":"Loris 313",
+    "benzerlik":85
+  },
+  {
+    "isim":"MAD X06",
+    "benzerlik":91
+  }
+],
+
+"notalar":{
+  "ust":["Portakal","Limon","Bergamot"],
+  "orta":["Meyveler"],
+  "alt":["Amber","Vanilya","Beyaz Misk"]
+},
+
+"mevsim":"İlkbahar / Yaz",
+
+"kalicilik":"10-12 Saat"
+  },
+
+  {
+    "id": 3,
+    "isim": "Stronger With You",
+    "marka": "Emporio Armani",
+    "cinsiyet": "Erkek",
+    "tur": "EDP",
+    "puan": 4.8,
+    "resim": "images/stronger.png",
+
+    "hissiyat":[
+    "Kurabiye Gibi",
+    "Lüks",
+    "Orman Gibi"
+],
+
+"kullanim":[
+    "Date",
+    "Parti",
+    "Akşam"
+],
+
+"mevsimler":[
+    "Sonbahar",
+    "Kış"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"çok yüksek",
+    
+
+    "kokuProfili": {
+      "tatli": 4,
+      "ferah": 1,
+      "odunsu": 4,
+      "baharatli": 3
+    },
+
+    "fiyatlar":[
+  {
+    "site":"Sephora",
+    "fiyat":"9499 TL",
+    "link":"https://www.sephora.com.tr/"
+  },
+  {
+    "site":"Beymen",
+    "fiyat":"9299 TL",
+    "link":"https://www.beymen.com/"
+  },
+  {
+    "site":"Trendyol",
+    "fiyat":"8999 TL",
+    "link":"https://www.trendyol.com/"
+  }
+],
+
+"muadiller":[
+  {
+    "isim":"Bargello 685",
+    "benzerlik":88
+  },
+  {
+    "isim":"Loris 313",
+    "benzerlik":85
+  },
+  {
+    "isim":"MAD P102",
+    "benzerlik":92
+  }
+
+ 
+],
+
+"notalar":{
+  "ust":["Portakal","Limon","Bergamot"],
+  "orta":["Meyveler"],
+  "alt":["Amber","Vanilya","Beyaz Misk"]
+},
+
+"mevsim":"İlkbahar / Yaz",
+
+"kalicilik":"10-12 Saat"
+  },
+
+  {
+    "id": 4,
+    "isim": "Baccarat Rouge 540",
+    "marka": "Maison Francis Kurkdjian",
+    "cinsiyet": "Unisex",
+    "tur": "EDP",
+    "puan": 4.9,
+    "resim": "images/baccarat.png",
+
+    "hissiyat":[
+    "Lüks",
+    "Temiz Çamaşır",
+    "Çiçek Bahçesi"
+],
+
+"kullanim":[
+    "Date",
+    "Parti",
+    "Özel Gün"
+],
+
+"mevsimler":[
+    "İlkbahar",
+    "Sonbahar",
+    "Kış"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+    "kokuProfili": {
+      "tatli": 4,
+      "ferah": 2,
+      "odunsu": 3,
+      "baharatli": 1
+    },
+
+    "fiyatlar":[
+  {
+    "site":"Beymen",
+    "fiyat":"13999 TL",
+    "link":"https://www.beymen.com/"
+  },
+  {
+    "site":"Harrods",
+    "fiyat":"14200 TL",
+    "link":"https://www.harrods.com/"
+  },
+  {
+    "site":"Trendyol",
+    "fiyat":"13650 TL",
+    "link":"https://www.trendyol.com/"
+  }
+],
+
+"muadiller":[
+  {
+    "isim":"Zara Red Temptation",
+    "benzerlik":94
+  },
+  {
+    "isim":"Bargello 709",
+    "benzerlik":90
+  },
+  {
+    "isim":"MAD P112",
+    "benzerlik":90
+  }
+
+],
+
+"notalar":{
+  "ust":["Safran","Yasemin"],
+  "orta":["Amberwood"],
+  "alt":["Sedir","Ambergris"]
+},
+
+"mevsim":"4 Mevsim",
+
+"kalicilik":"12+ Saat"
+  },
+
+  {
+  "id": 5,
+  "isim": "Miss Dior",
+  "marka": "Dior",
+  "resim": "images/missdior.png",
+  "cinsiyet": "Kadın",
+  "tur": "EDP",
+  "puan": "4.8",
+  "hissiyat":[
+    "Çiçek Bahçesi",
+    "Yeni Duş Almış",
+    "Meyvemsi"
+],
+
+"kullanim":[
+    "Günlük",
+    "Ofis",
+    "Date"
+],
+
+"mevsimler":[
+    "İlkbahar",
+    "Yaz"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "koku": {
+    "tatli": 4,
+    "ferah": 4,
+    "odunsu": 2,
+    "baharatli": 1
+  },
+
+  "mevsim": "İlkbahar / Yaz",
+
+  "kalicilik": "8-10 Saat",
+
+  "yayilim": "Orta - Güçlü",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "6099 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "5989 TL",
+      "link": "https://www.boyner.com.tr/"
+    },
+    {
+      "site": "Trendyol",
+      "fiyat": "5850 TL",
+      "link": "https://www.trendyol.com/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "Zara Wonder Rose",
+      "benzerlik": 89
+    },
+    {
+      "isim": "Bargello 122",
+      "benzerlik": 91
+    },
+    {
+        "isim":"MAD P103",
+        "benzerlik":93
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Bergamot"],
+    "orta": ["Gül", "Şakayık"],
+    "alt": ["Vanilya", "Beyaz Misk"]
+  }
+},
+
+{
+  "id": 6,
+  "isim": "Burberry Her",
+  "marka": "Burberry",
+  "resim": "images/burberry.png",
+  "cinsiyet": "Kadın",
+  "tur": "EDP",
+  "puan": "4.8",
+
+  "hissiyat":[
+    "Meyvemsi",
+    "Kurabiye Gibi",
+    "Çiçek Bahçesi"
+],
+
+"kullanim":[
+    "Günlük",
+    "Date",
+    "Tatil"
+],
+
+"mevsimler":[
+    "İlkbahar",
+    "Yaz"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "koku": {
+    "tatli": 5,
+    "ferah": 3,
+    "odunsu": 1,
+    "baharatli": 1
+  },
+
+  "mevsim": "İlkbahar",
+
+  "kalicilik": "8 Saat",
+
+  "yayilim": "Orta",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "5899 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "5750 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "Zara Red Temptation",
+      "benzerlik": 86
+    },
+    {
+      "isim": "Bargello 557",
+      "benzerlik": 90
+    },
+    {"isim":"MAD P120",
+    "benzerlik":91
+
+    }
+
+  ],
+
+  "notalar": {
+    "ust": ["Çilek", "Ahududu"],
+    "orta": ["Yasemin"],
+    "alt": ["Misk", "Amber"]
+  }
+},
+
+{
+  "id": 7,
+  "isim": "Burberry Her Elixir",
+  "marka": "Burberry",
+  "resim": "images/burberryherelixir.png",
+  "cinsiyet": "Kadın",
+  "tur": "EDP",
+  "puan": "4.9",
+
+  "hissiyat":[
+    "Kurabiye Gibi",
+    "Meyvemsi",
+    "Lüks"
+],
+
+"kullanim":[
+    "Date",
+    "Parti",
+    "Akşam"
+],
+
+"mevsimler":[
+    "Sonbahar",
+    "Kış"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "koku": {
+    "tatli": 5,
+    "ferah": 2,
+    "odunsu": 1,
+    "baharatli": 1
+  },
+
+  "mevsim": "Sonbahar / Kış",
+
+  "kalicilik": "10 Saat",
+
+  "yayilim": "Güçlü",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "6399 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "6250 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "Lattafa Yara",
+      "benzerlik": 88
+    },
+    {
+      "isim": "Bargello 558",
+      "benzerlik": 90
+    },
+    {
+        "isim":"MAD P121",
+        "benzerlik":92
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Çilek"],
+    "orta": ["Yasemin"],
+    "alt": ["Vanilya", "Amber"]
+  }
+},
+
+
+{
+  "id": 8,
+  "isim": "Coco Mademoiselle",
+  "marka": "Chanel",
+  "cinsiyet": "Kadın",
+  "tur": "EDP",
+  "puan": 4.9,
+  "resim": "images/cocomademoiselle.png",
+  "hissiyat":[
+    "Çiçek Bahçesi",
+    "Lüks",
+    "Yeni Duş Almış"
+],
+
+"kullanim":[
+    "Ofis",
+    "Date",
+    "Günlük"
+],
+
+"mevsimler":[
+    "İlkbahar",
+    "Sonbahar"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili": {
+    "tatli": 3,
+    "ferah": 4,
+    "odunsu": 3,
+    "baharatli": 2
+  },
+
+  "mevsim": "İlkbahar / Sonbahar",
+  "kalicilik": "8-10 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "7299 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "7150 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD P103",
+      "benzerlik": 91
+    },
+    {
+      "isim": "Bargello 122",
+      "benzerlik": 89
+    },
+    {
+      "isim": "Zara Femme",
+      "benzerlik": 82
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Portakal", "Bergamot"],
+    "orta": ["Gül", "Yasemin"],
+    "alt": ["Paçuli", "Vanilya", "Beyaz Misk"]
+  }
+},
+
+{
+  "id": 9,
+  "isim": "Si",
+  "marka": "Armani",
+  "cinsiyet": "Kadın",
+  "tur": "EDP",
+  "puan": 4.8,
+  "resim": "images/si.png",
+  "hissiyat":[
+    "Lüks",
+    "Kurabiye Gibi",
+    "Çiçek Bahçesi"
+],
+
+"kullanim":[
+    "Date",
+    "Akşam",
+    "Ofis"
+],
+
+"mevsimler":[
+    "Sonbahar",
+    "Kış"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili": {
+    "tatli": 4,
+    "ferah": 2,
+    "odunsu": 3,
+    "baharatli": 1
+  },
+
+  "mevsim": "Sonbahar / Kış",
+  "kalicilik": "9 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "6399 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "6250 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD P109",
+      "benzerlik": 92
+    },
+    {
+      "isim": "Bargello 122",
+      "benzerlik": 90
+    },
+    {
+      "isim": "Zara Gardenia",
+      "benzerlik": 84
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Siyah Frenk Üzümü"],
+    "orta": ["Gül", "Frezya"],
+    "alt": ["Vanilya", "Paçuli", "Odunsu Notalar"]
+  }
+},
+
+{
+  "id": 10,
+  "isim": "Prada Paradoxe",
+  "marka": "Prada",
+  "cinsiyet": "Kadın",
+  "tur": "EDP",
+  "puan": 4.9,
+  "resim": "images/paradoxe.png",
+  "hissiyat":[
+    "Yeni Duş Almış",
+    "Çiçek Bahçesi",
+    "Lüks"
+],
+
+"kullanim":[
+    "Günlük",
+    "Ofis",
+    "Date"
+],
+
+"mevsimler":[
+    "İlkbahar",
+    "Yaz"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili": {
+    "tatli": 3,
+    "ferah": 4,
+    "odunsu": 2,
+    "baharatli": 1
+  },
+
+  "mevsim": "İlkbahar / Yaz",
+  "kalicilik": "8 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "6899 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "6750 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD P151",
+      "benzerlik": 91
+    },
+    {
+      "isim": "Bargello 561",
+      "benzerlik": 88
+    },
+    {
+      "isim": "Zara Sublime Epoque",
+      "benzerlik": 87
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Bergamot", "Armut"],
+    "orta": ["Portakal Çiçeği", "Yasemin"],
+    "alt": ["Amber", "Beyaz Misk", "Benzoin"]
+  }
+},
+
+
+{
+  "id": 11,
+  "isim": "Donna Born In Roma",
+  "marka": "Valentino",
+  "cinsiyet": "Kadın",
+  "tur": "EDP",
+  "puan": 4.9,
+  "resim": "images/borninroma.png",
+  "hissiyat":[
+    "Kurabiye Gibi",
+    "Lüks",
+    "Çiçek Bahçesi"
+],
+
+"kullanim":[
+    "Date",
+    "Parti",
+    "Akşam"
+],
+
+"mevsimler":[
+    "Sonbahar",
+    "Kış"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili": {
+    "tatli": 4,
+    "ferah": 3,
+    "odunsu": 2,
+    "baharatli": 1
+  },
+
+  "mevsim": "Sonbahar / Kış",
+  "kalicilik": "9 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "6999 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "6849 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD P152",
+      "benzerlik": 92
+    },
+    {
+      "isim": "Bargello 561",
+      "benzerlik": 90
+    },
+    {
+      "isim": "Zara Red Temptation",
+      "benzerlik": 87
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Siyah Frenk Üzümü", "Bergamot"],
+    "orta": ["Yasemin"],
+    "alt": ["Vanilya", "Kaşmir Ağacı"]
+  }
+},
+
+{
+  "id": 12,
+  "isim": "Sauvage Elixir",
+  "marka": "Dior",
+  "cinsiyet": "Erkek",
+  "tur": "Parfum",
+  "puan": 5.0,
+  "resim": "images/sauvageelixir.png",
+  "hissiyat":[
+    "Orman Gibi",
+    "Lüks",
+    "Baharatlı"
+],
+
+"kullanim":[
+    "Akşam",
+    "Parti",
+    "Date"
+],
+
+"mevsimler":[
+    "Sonbahar",
+    "Kış"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili": {
+    "tatli": 1,
+    "ferah": 2,
+    "odunsu": 5,
+    "baharatli": 5
+  },
+
+  "mevsim": "Sonbahar / Kış",
+  "kalicilik": "12+ Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "8399 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "8250 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD E110",
+      "benzerlik": 94
+    },
+    {
+      "isim": "Bargello 567",
+      "benzerlik": 91
+    },
+    {
+      "isim": "Zara For Him Red Edition",
+      "benzerlik": 84
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Tarçın", "Kakule"],
+    "orta": ["Lavanta"],
+    "alt": ["Meyan Kökü", "Amber", "Paçuli"]
+  }
+},
+
+{
+  "id": 13,
+  "isim": "Bleu de Chanel",
+  "marka": "Chanel",
+  "cinsiyet": "Erkek",
+  "tur": "EDP",
+  "puan": 4.9,
+  "resim": "images/bleudechanel.png",
+  "hissiyat":[
+    "Yeni Duş Almış",
+    "Deniz Esintisi",
+    "Lüks"
+],
+
+"kullanim":[
+    "Ofis",
+    "Günlük",
+    "Date"
+],
+
+"mevsimler":[
+    "İlkbahar",
+    "Yaz",
+    "Sonbahar",
+    "Kış"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili": {
+    "tatli": 1,
+    "ferah": 4,
+    "odunsu": 4,
+    "baharatli": 2
+  },
+
+  "mevsim": "4 Mevsim",
+  "kalicilik": "8-10 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "7299 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "7150 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD E102",
+      "benzerlik": 93
+    },
+    {
+      "isim": "Bargello 561",
+      "benzerlik": 89
+    },
+    {
+      "isim": "Zara Vibrant Leather",
+      "benzerlik": 86
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Greyfurt", "Limon", "Nane"],
+    "orta": ["Zencefil", "Yasemin"],
+    "alt": ["Tütsü", "Sedir", "Sandal Ağacı"]
+  }
+},
+
+
+{
+  "id": 14,
+  "isim": "Y",
+  "marka": "Yves Saint Laurent",
+  "cinsiyet": "Erkek",
+  "tur": "EDP",
+  "puan": 4.9,
+  "resim": "images/yedp.png",
+  "hissiyat":[
+    "Yeni Duş Almış",
+    "Deniz Esintisi",
+    "Meyvemsi"
+],
+
+"kullanim":[
+    "Günlük",
+    "Ofis",
+    "Spor"
+],
+
+"mevsimler":[
+    "İlkbahar",
+    "Yaz",
+    "Sonbahar",
+    "Kış"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili": {
+    "tatli": 2,
+    "ferah": 5,
+    "odunsu": 3,
+    "baharatli": 2
+  },
+
+  "mevsim": "4 Mevsim",
+  "kalicilik": "8-10 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "6799 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "6650 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD E121",
+      "benzerlik": 93
+    },
+    {
+      "isim": "Bargello 685",
+      "benzerlik": 90
+    },
+    {
+      "isim": "Zara Seoul",
+      "benzerlik": 86
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Elma", "Bergamot", "Zencefil"],
+    "orta": ["Adaçayı", "Ardıç"],
+    "alt": ["Amberwood", "Tonka Fasulyesi", "Vetiver"]
+  }
+},
+
+{
+  "id": 15,
+  "isim": "Naxos",
+  "marka": "Xerjoff",
+  "cinsiyet": "Unisex",
+  "tur": "EDP",
+  "puan": 5.0,
+  "resim": "images/naxos.png",
+  "hissiyat":[
+    "Kurabiye Gibi",
+    "Orman Gibi",
+    "Lüks"
+],
+
+"kullanim":[
+    "Date",
+    "Parti",
+    "Akşam"
+],
+
+"mevsimler":[
+    "Sonbahar",
+    "Kış"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili": {
+    "tatli": 4,
+    "ferah": 2,
+    "odunsu": 3,
+    "baharatli": 4
+  },
+
+  "mevsim": "Sonbahar / Kış",
+  "kalicilik": "12+ Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sevil",
+      "fiyat": "11499 TL",
+      "link": "https://www.sevil.com.tr/"
+    },
+    {
+      "site": "Beymen",
+      "fiyat": "11250 TL",
+      "link": "https://www.beymen.com/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD U103",
+      "benzerlik": 89
+    },
+    {
+      "isim": "Bargello 709",
+      "benzerlik": 87
+    },
+    {
+      "isim": "Zara Rich Warm Addictive",
+      "benzerlik": 82
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Lavanta", "Bergamot", "Limon"],
+    "orta": ["Bal", "Tarçın", "Kaşmir"],
+    "alt": ["Tütün", "Tonka Fasulyesi", "Vanilya"]
+  }
+},
+
+{
+  "id": 16,
+  "isim": "Oud for Greatness",
+  "marka": "Initio",
+  "cinsiyet": "Unisex",
+  "tur": "EDP",
+  "puan": 5.0,
+  "resim": "images/oudforgreatness.png",
+  "hissiyat":[
+    "🌲 Orman Gibi",
+    "🔥 Gizemli",
+    "💎 Lüks"
+],
+
+"kullanim":[
+    "🌙 Akşam",
+    "❤️ Date",
+    "🎉 Parti"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili": {
+    "tatli": 1,
+    "ferah": 1,
+    "odunsu": 5,
+    "baharatli": 5
+  },
+
+  "mevsim": "Sonbahar / Kış",
+  "kalicilik": "12+ Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Beymen",
+      "fiyat": "14999 TL",
+      "link": "https://www.beymen.com/"
+    },
+    {
+      "site": "Sevil",
+      "fiyat": "14750 TL",
+      "link": "https://www.sevil.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD U108",
+      "benzerlik": 91
+    },
+    {
+      "isim": "Bargello 786",
+      "benzerlik": 89
+    },
+    {
+      "isim": "Zara Magnificently Dubai",
+      "benzerlik": 81
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Safran", "Lavanta"],
+    "orta": ["Doğal Oud"],
+    "alt": ["Paçuli", "Misk"]
+  }
+}
+
+,
+{
+  "id": 17,
+  "isim": "Black Opium",
+  "marka": "Yves Saint Laurent",
+  "cinsiyet": "Kadın",
+  "tur": "EDP",
+  "puan": 4.9,
+  "resim": "images/blackopium.png",
+  "hissiyat":[
+    "☕ Kahveli",
+    "🍦 Vanilyalı",
+    "❤️ Baştan Çıkarıcı"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🌙 Akşam",
+    "🎉 Parti"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili": {
+    "tatli": 5,
+    "ferah": 1,
+    "odunsu": 2,
+    "baharatli": 3
+  },
+
+  "mevsim": "Sonbahar / Kış",
+  "kalicilik": "9-11 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "6999 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "6849 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD P136",
+      "benzerlik": 93
+    },
+    {
+      "isim": "Bargello 384",
+      "benzerlik": 91
+    },
+    {
+      "isim": "Zara Gardenia",
+      "benzerlik": 88
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Armut", "Pembe Biber", "Portakal Çiçeği"],
+    "orta": ["Kahve", "Yasemin"],
+    "alt": ["Vanilya", "Sedir", "Paçuli"]
+  }
+},
+
+{
+  "id": 18,
+  "isim": "Good Girl",
+  "marka": "Carolina Herrera",
+  "cinsiyet": "Kadın",
+  "tur": "EDP",
+  "puan": 4.9,
+  "resim": "images/goodgirl.png",
+  "hissiyat":[
+    "🍦 Vanilyalı",
+    "🌹 Çiçek Bahçesi",
+    "❤️ Baştan Çıkarıcı"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🎉 Parti",
+    "🌙 Akşam"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış",
+    "🌸 İlkbahar"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili": {
+    "tatli": 4,
+    "ferah": 2,
+    "odunsu": 2,
+    "baharatli": 3
+  },
+
+  "mevsim": "Sonbahar / Kış",
+  "kalicilik": "10 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "6899 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "6750 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD P143",
+      "benzerlik": 92
+    },
+    {
+      "isim": "Bargello 709",
+      "benzerlik": 90
+    },
+    {
+      "isim": "Zara Deep Garden",
+      "benzerlik": 85
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Badem", "Kahve"],
+    "orta": ["Sümbek", "Yasemin"],
+    "alt": ["Tonka Fasulyesi", "Kakao", "Vanilya"]
+  }
+},
+
+{
+  "id": 19,
+  "isim": "My Way",
+  "marka": "Giorgio Armani",
+  "cinsiyet": "Kadın",
+  "tur": "EDP",
+  "puan": 4.8,
+  "resim": "images/myway.png",
+  "hissiyat":[
+    "🌹 Çiçek Bahçesi",
+    "🧺 Temiz Çamaşır",
+    "💎 Lüks"
+],
+
+"kullanim":[
+    "☀️ Günlük",
+    "🏢 Ofis",
+    "❤️ Date"
+],
+
+"mevsimler":[
+    "🌸 İlkbahar",
+    "☀️ Yaz",
+    "🍂 Sonbahar"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili": {
+    "tatli": 3,
+    "ferah": 4,
+    "odunsu": 1,
+    "baharatli": 1
+  },
+
+  "mevsim": "İlkbahar / Yaz",
+  "kalicilik": "8 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "6699 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "6550 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD P167",
+      "benzerlik": 91
+    },
+    {
+      "isim": "Bargello 561",
+      "benzerlik": 89
+    },
+    {
+      "isim": "Zara Wonder Rose",
+      "benzerlik": 84
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Bergamot", "Portakal Çiçeği"],
+    "orta": ["Sümbek", "Yasemin"],
+    "alt": ["Vanilya", "Beyaz Misk", "Sedir"]
+  }
+}
+
+,
+{
+  "id": 20,
+  "isim": "La Vie Est Belle",
+  "marka": "Lancôme",
+  "cinsiyet": "Kadın",
+  "tur": "EDP",
+  "puan": 4.9,
+  "resim": "images/lavieestbelle.png",
+  "hissiyat":[
+    "🍪 Kurabiye Gibi",
+    "🍦 Vanilyalı",
+    "🌹 Çiçek Bahçesi"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🎉 Parti",
+    "🌙 Akşam"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış",
+    "🌸 İlkbahar"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili": {
+    "tatli": 5,
+    "ferah": 2,
+    "odunsu": 2,
+    "baharatli": 1
+  },
+
+  "mevsim": "Sonbahar / Kış",
+  "kalicilik": "10-12 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "6899 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "6750 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD P128",
+      "benzerlik": 93
+    },
+    {
+      "isim": "Bargello 122",
+      "benzerlik": 91
+    },
+    {
+      "isim": "Zara Femme",
+      "benzerlik": 86
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Armut", "Siyah Frenk Üzümü"],
+    "orta": ["Süsen", "Yasemin", "Portakal Çiçeği"],
+    "alt": ["Pralin", "Vanilya", "Paçuli", "Tonka Fasulyesi"]
+  }
+},
+
+{
+  "id": 21,
+  "isim": "Libre Intense",
+  "marka": "Yves Saint Laurent",
+  "cinsiyet": "Kadın",
+  "tur": "EDP",
+  "puan": 4.9,
+  "resim": "images/libreintense.png",
+  "hissiyat":[
+    "🍦 Vanilyalı",
+    "🌹 Çiçek Bahçesi",
+    "💎 Lüks"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🌙 Akşam",
+    "🏢 Ofis"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış",
+    "🌸 İlkbahar"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+
+  "kokuProfili": {
+    "tatli": 4,
+    "ferah": 2,
+    "odunsu": 2,
+    "baharatli": 2
+  },
+
+  "mevsim": "Sonbahar / Kış",
+  "kalicilik": "11 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "7199 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "7050 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD P111",
+      "benzerlik": 94
+    },
+    {
+      "isim": "Bargello 709",
+      "benzerlik": 91
+    },
+    {
+      "isim": "Zara Golden Decade",
+      "benzerlik": 92
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Lavanta", "Bergamot", "Mandalina"],
+    "orta": ["Portakal Çiçeği", "Yasemin Sambac"],
+    "alt": ["Vanilya", "Ambergris", "Vetiver", "Tonka Fasulyesi"]
+  }
+},
+
+{
+  "id": 22,
+  "isim": "Alien",
+  "marka": "Mugler",
+  "cinsiyet": "Kadın",
+  "tur": "EDP",
+  "puan": 4.8,
+  "resim": "images/alien.png",
+  "hissiyat":[
+    "🌹 Çiçek Bahçesi",
+    "💎 Lüks",
+    "🔥 Gizemli"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🌙 Akşam",
+    "🎉 Parti"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış",
+    "🌸 İlkbahar"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili": {
+    "tatli": 3,
+    "ferah": 1,
+    "odunsu": 3,
+    "baharatli": 2
+  },
+
+  "mevsim": "Sonbahar / Kış",
+  "kalicilik": "12 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "6799 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "6650 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD P139",
+      "benzerlik": 92
+    },
+    {
+      "isim": "Bargello 384",
+      "benzerlik": 89
+    },
+    {
+      "isim": "Zara Violet Blossom",
+      "benzerlik": 85
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Yasemin Sambac"],
+    "orta": ["Kaşmir Ağacı"],
+    "alt": ["Amber"]
+  }
+}
+
+,
+{
+  "id": 23,
+  "isim": "J'adore",
+  "marka": "Dior",
+  "cinsiyet": "Kadın",
+  "tur": "EDP",
+  "puan": 4.8,
+  "resim": "images/jadore.png",
+  "hissiyat":[
+    "🌹 Çiçek Bahçesi",
+    "🧺 Temiz Çamaşır",
+    "💎 Lüks"
+],
+
+"kullanim":[
+    "🏢 Ofis",
+    "☀️ Günlük",
+    "❤️ Date"
+],
+
+"mevsimler":[
+    "🌸 İlkbahar",
+    "☀️ Yaz",
+    "🍂 Sonbahar"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili": {
+    "tatli": 2,
+    "ferah": 5,
+    "odunsu": 1,
+    "baharatli": 1
+  },
+
+  "mevsim": "İlkbahar / Yaz",
+  "kalicilik": "8-10 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "6999 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "6849 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD P145",
+      "benzerlik": 91
+    },
+    {
+      "isim": "Bargello 247",
+      "benzerlik": 89
+    },
+    {
+      "isim": "Zara Orchid",
+      "benzerlik": 84
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Armut", "Kavun", "Manolya"],
+    "orta": ["Yasemin", "Gül", "Orkide"],
+    "alt": ["Misk", "Vanilya", "Sedir"]
+  }
+},
+
+{
+  "id": 24,
+  "isim": "Delina",
+  "marka": "Parfums de Marly",
+  "cinsiyet": "Kadın",
+  "tur": "EDP",
+  "puan": 5.0,
+  "resim": "images/delina.png",
+  "hissiyat":[
+    "🌹 Çiçek Bahçesi",
+    "🍒 Meyvemsi",
+    "💎 Lüks"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "☀️ Günlük",
+    "🏢 Ofis"
+],
+
+"mevsimler":[
+    "🌸 İlkbahar",
+    "☀️ Yaz",
+    "🍂 Sonbahar"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili": {
+    "tatli": 4,
+    "ferah": 3,
+    "odunsu": 1,
+    "baharatli": 2
+  },
+
+  "mevsim": "İlkbahar / Yaz",
+  "kalicilik": "10-12 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Beymen",
+      "fiyat": "12999 TL",
+      "link": "https://www.beymen.com/"
+    },
+    {
+      "site": "Sevil",
+      "fiyat": "12750 TL",
+      "link": "https://www.sevil.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD P190",
+      "benzerlik": 90
+    },
+    {
+      "isim": "Bargello 709",
+      "benzerlik": 88
+    },
+    {
+      "isim": "Zara Rose Gourmand",
+      "benzerlik": 84
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Liçi", "Ravent", "Bergamot"],
+    "orta": ["Türk Gülü", "Şakayık", "Vanilya"],
+    "alt": ["Kaşmir Ağacı", "Misk", "Vetiver"]
+  }
+},
+
+{
+  "id": 25,
+  "isim": "Delina Exclusif",
+  "marka": "Parfums de Marly",
+  "cinsiyet": "Kadın",
+  "tur": "EDP",
+  "puan": 5.0,
+  "resim": "images/delinaexclusif.png",
+  "hissiyat":[
+    "🌹 Çiçek Bahçesi",
+    "🍦 Vanilyalı",
+    "💎 Lüks",
+    "❤️ Baştan Çıkarıcı"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🌙 Akşam",
+    "🎉 Parti"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış",
+    "🌸 İlkbahar"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili": {
+    "tatli": 5,
+    "ferah": 2,
+    "odunsu": 2,
+    "baharatli": 2
+  },
+
+  "mevsim": "Sonbahar / Kış",
+  "kalicilik": "12+ Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Beymen",
+      "fiyat": "13499 TL",
+      "link": "https://www.beymen.com/"
+    },
+    {
+      "site": "Sevil",
+      "fiyat": "13250 TL",
+      "link": "https://www.sevil.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD P191",
+      "benzerlik": 91
+    },
+    {
+      "isim": "Bargello 710",
+      "benzerlik": 89
+    },
+    {
+      "isim": "Zara Rose Gourmand",
+      "benzerlik": 86
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Armut", "Liçi", "Bergamot"],
+    "orta": ["Türk Gülü", "Tütsü"],
+    "alt": ["Vanilya", "Amber", "Odunsu Notalar"]
+  }
+}
+,
+{
+  "id": 26,
+  "isim": "Le Male Le Parfum",
+  "marka": "Jean Paul Gaultier",
+  "cinsiyet": "Erkek",
+  "tur": "EDP",
+  "puan": 4.9,
+  "resim": "images/lemaleleparfum.png",
+  "hissiyat":[
+    "🍦 Vanilyalı",
+    "🌲 Orman Gibi",
+    "💎 Lüks",
+    "❤️ Baştan Çıkarıcı"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🌙 Akşam",
+    "🎉 Parti"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili": {
+    "tatli": 3,
+    "ferah": 2,
+    "odunsu": 3,
+    "baharatli": 4
+  },
+
+  "mevsim": "Sonbahar / Kış",
+  "kalicilik": "10-12 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "6699 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "6550 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD E145",
+      "benzerlik": 92
+    },
+    {
+      "isim": "Bargello 685",
+      "benzerlik": 90
+    },
+    {
+      "isim": "Zara Warm Black",
+      "benzerlik": 84
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Kakule"],
+    "orta": ["Lavanta", "Süsen"],
+    "alt": ["Vanilya", "Oryantal Notalar", "Odunsu Notalar"]
+  }
+},
+
+{
+  "id": 27,
+  "isim": "The Most Wanted",
+  "marka": "Azzaro",
+  "cinsiyet": "Erkek",
+  "tur": "EDP Intense",
+  "puan": 4.9,
+  "resim": "images/themostwanted.png",
+  "hissiyat":[
+    "🍪 Kurabiye Gibi",
+    "🍦 Vanilyalı",
+    "❤️ Baştan Çıkarıcı",
+    "🔥 Gizemli"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🎉 Parti",
+    "🌙 Akşam"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili": {
+    "tatli": 4,
+    "ferah": 1,
+    "odunsu": 3,
+    "baharatli": 4
+  },
+
+  "mevsim": "Sonbahar / Kış",
+  "kalicilik": "10 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "6499 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "6399 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD E148",
+      "benzerlik": 91
+    },
+    {
+      "isim": "Bargello 689",
+      "benzerlik": 90
+    },
+    {
+      "isim": "Zara Rich Warm Addictive",
+      "benzerlik": 82
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Kakule"],
+    "orta": ["Toffee"],
+    "alt": ["Amberwood"]
+  }
+},
+
+{
+  "id": 28,
+  "isim": "Invictus Victory Elixir",
+  "marka": "Paco Rabanne",
+  "cinsiyet": "Erkek",
+  "tur": "Parfum Intense",
+  "puan": 4.8,
+  "resim": "images/invictusvictoryelixir.png",
+  "hissiyat":[
+    "🍦 Vanilyalı",
+    "🍪 Kurabiye Gibi",
+    "❤️ Baştan Çıkarıcı",
+    "🔥 Gizemli"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🎉 Parti",
+    "🌙 Akşam"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili": {
+    "tatli": 4,
+    "ferah": 2,
+    "odunsu": 3,
+    "baharatli": 3
+  },
+
+  "mevsim": "Sonbahar / Kış",
+  "kalicilik": "11 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "6599 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "6450 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD E151",
+      "benzerlik": 90
+    },
+    {
+      "isim": "Bargello 692",
+      "benzerlik": 89
+    },
+    {
+      "isim": "Zara Night Pour Homme",
+      "benzerlik": 83
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Lavanta", "Kakule"],
+    "orta": ["Tütsü"],
+    "alt": ["Vanilya", "Tonka Fasulyesi", "Paçuli"]
+  }
+},
+
+{
+  "id": 29,
+  "isim": "Spicebomb Extreme",
+  "marka": "Viktor & Rolf",
+  "cinsiyet": "Erkek",
+  "tur": "EDP",
+  "puan": 4.9,
+  "resim": "images/spicebombextreme.png",
+  "hissiyat":[
+    "☕ Kahveli",
+    "🍦 Vanilyalı",
+    "🔥 Gizemli",
+    "🌲 Orman Gibi"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🌙 Akşam",
+    "🎉 Parti"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili": {
+    "tatli": 3,
+    "ferah": 1,
+    "odunsu": 3,
+    "baharatli": 5
+  },
+
+  "mevsim": "Sonbahar / Kış",
+  "kalicilik": "11 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "6799 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "6650 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD E159",
+      "benzerlik": 92
+    },
+    {
+      "isim": "Bargello 703",
+      "benzerlik": 90
+    },
+    {
+      "isim": "Zara Tobacco Collection Rich Warm Addictive",
+      "benzerlik": 85
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Karabiber", "Lavanta"],
+    "orta": ["Tarçın", "Kimyon"],
+    "alt": ["Vanilya", "Tütün"]
+  }
+}
+
+,
+{
+  "id": 30,
+  "isim": "Pegasus",
+  "marka": "Parfums de Marly",
+  "cinsiyet": "Erkek",
+  "tur": "EDP",
+  "puan": 4.8,
+  "resim": "images/pegasus.png",
+  "hissiyat":[
+    "🍦 Vanilyalı",
+    "💎 Lüks",
+    "🌲 Orman Gibi",
+    "❤️ Baştan Çıkarıcı"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🏢 Ofis",
+    "🌙 Akşam"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış",
+    "🌸 İlkbahar"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili": {
+    "tatli": 3,
+    "ferah": 2,
+    "odunsu": 4,
+    "baharatli": 3
+  },
+
+  "mevsim": "Sonbahar / Kış",
+  "kalicilik": "10-12 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Beymen",
+      "fiyat": "12499 TL",
+      "link": "https://www.beymen.com/"
+    },
+    {
+      "site": "Sevil",
+      "fiyat": "12250 TL",
+      "link": "https://www.sevil.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD E171",
+      "benzerlik": 90
+    },
+    {
+      "isim": "Bargello 715",
+      "benzerlik": 88
+    },
+    {
+      "isim": "Zara Tobacco Collection Rich Warm Addictive",
+      "benzerlik": 82
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Heliotrop", "Kimyon", "Bergamot"],
+    "orta": ["Badem", "Lavanta", "Yasemin"],
+    "alt": ["Vanilya", "Sandal Ağacı", "Amber"]
+  }
+},
+
+{
+  "id": 31,
+  "isim": "Terre d'Hermès",
+  "marka": "Hermès",
+  "cinsiyet": "Erkek",
+  "tur": "EDT",
+  "puan": 4.9,
+  "resim": "images/terredhermes.png",
+  "hissiyat":[
+    "🌲 Orman Gibi",
+    "🌿 Doğal",
+    "💎 Lüks"
+],
+
+"kullanim":[
+    "🏢 Ofis",
+    "☀️ Günlük",
+    "❤️ Date"
+],
+
+"mevsimler":[
+    "🌸 İlkbahar",
+    "☀️ Yaz",
+    "🍂 Sonbahar"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili": {
+    "tatli": 1,
+    "ferah": 4,
+    "odunsu": 5,
+    "baharatli": 2
+  },
+
+  "mevsim": "4 Mevsim",
+  "kalicilik": "8 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "6499 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "6399 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD E176",
+      "benzerlik": 91
+    },
+    {
+      "isim": "Bargello 690",
+      "benzerlik": 89
+    },
+    {
+      "isim": "Zara Vibrant Leather",
+      "benzerlik": 85
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Portakal", "Greyfurt"],
+    "orta": ["Karabiber", "Sardunya"],
+    "alt": ["Vetiver", "Sedir", "Paçuli"]
+  }
+},
+
+{
+  "id": 32,
+  "isim": "Acqua di Gio Profumo",
+  "marka": "Giorgio Armani",
+  "cinsiyet": "Erkek",
+  "tur": "EDP",
+  "puan": 4.9,
+  "resim": "images/acquadigioprofumo.png",
+  "hissiyat":[
+    "🌊 Deniz Esintisi",
+    "🌲 Orman Gibi",
+    "💎 Lüks"
+],
+
+"kullanim":[
+    "🏢 Ofis",
+    "☀️ Günlük",
+    "❤️ Date"
+],
+
+"mevsimler":[
+    "🌸 İlkbahar",
+    "☀️ Yaz",
+    "🍂 Sonbahar"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili": {
+    "tatli": 1,
+    "ferah": 5,
+    "odunsu": 3,
+    "baharatli": 2
+  },
+
+  "mevsim": "İlkbahar / Yaz",
+  "kalicilik": "8-10 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Sephora",
+      "fiyat": "6599 TL",
+      "link": "https://www.sephora.com.tr/"
+    },
+    {
+      "site": "Boyner",
+      "fiyat": "6450 TL",
+      "link": "https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD E181",
+      "benzerlik": 92
+    },
+    {
+      "isim": "Bargello 700",
+      "benzerlik": 90
+    },
+    {
+      "isim": "Zara Vibrant Leather Summer",
+      "benzerlik": 84
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Bergamot", "Deniz Notaları"],
+    "orta": ["Biberiye", "Adaçayı", "Sardunya"],
+    "alt": ["Tütsü", "Paçuli"]
+  }
+},
+
+{
+  "id": 33,
+  "isim": "Noir Extreme",
+  "marka": "Tom Ford",
+  "cinsiyet": "Erkek",
+  "tur": "EDP",
+  "puan": 4.9,
+  "resim": "images/noirextreme.png",
+  "hissiyat":[
+    "🍪 Kurabiye Gibi",
+    "🍦 Vanilyalı",
+    "💎 Lüks",
+    "🔥 Gizemli"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🌙 Akşam",
+    "🎉 Parti"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili": {
+    "tatli": 3,
+    "ferah": 1,
+    "odunsu": 4,
+    "baharatli": 4
+  },
+
+  "mevsim": "Sonbahar / Kış",
+  "kalicilik": "10 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Beymen",
+      "fiyat": "8999 TL",
+      "link": "https://www.beymen.com/"
+    },
+    {
+      "site": "Sevil",
+      "fiyat": "8799 TL",
+      "link": "https://www.sevil.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD E190",
+      "benzerlik": 91
+    },
+    {
+      "isim": "Bargello 721",
+      "benzerlik": 89
+    },
+    {
+      "isim": "Zara Warm Black",
+      "benzerlik": 84
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Kakule", "Kakule", "Mandalina"],
+    "orta": ["Kulfi", "Gül", "Yasemin"],
+    "alt": ["Amber", "Vanilya", "Sandal Ağacı"]
+  }
+}
+
+,
+{
+  "id": 34,
+  "isim": "Erba Gold",
+  "marka": "Xerjoff",
+  "cinsiyet": "Unisex",
+  "tur": "EDP",
+  "puan": 4.9,
+  "resim": "images/erbagold.png",
+  "hissiyat":[
+    "🍒 Meyvemsi",
+    "💎 Lüks",
+    "🌊 Deniz Esintisi"
+],
+
+"kullanim":[
+    "☀️ Günlük",
+    "❤️ Date",
+    "✈️ Tatil"
+],
+
+"mevsimler":[
+    "🌸 İlkbahar",
+    "☀️ Yaz",
+    "🍂 Sonbahar"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili": {
+    "tatli": 4,
+    "ferah": 4,
+    "odunsu": 2,
+    "baharatli": 1
+  },
+
+  "mevsim": "İlkbahar / Yaz",
+  "kalicilik": "10-12 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Beymen",
+      "fiyat": "11999 TL",
+      "link": "https://www.beymen.com/"
+    },
+    {
+      "site": "Sevil",
+      "fiyat": "11750 TL",
+      "link": "https://www.sevil.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD U112",
+      "benzerlik": 90
+    },
+    {
+      "isim": "Bargello 730",
+      "benzerlik": 88
+    },
+    {
+      "isim": "Zara Sunrise On The Red Sand Dunes",
+      "benzerlik": 83
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Limon", "Portakal", "Bergamot"],
+    "orta": ["Zencefil", "Kavun", "Elma"],
+    "alt": ["Amber", "Misk", "Vanilya"]
+  }
+},
+
+{
+  "id": 35,
+  "isim": "Lost Cherry",
+  "marka": "Tom Ford",
+  "cinsiyet": "Unisex",
+  "tur": "EDP",
+  "puan": 4.8,
+  "resim": "images/lostcherry.png",
+  "hissiyat":[
+    "🍒 Meyvemsi",
+    "🍦 Vanilyalı",
+    "❤️ Baştan Çıkarıcı"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🌙 Akşam",
+    "🎉 Parti"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili": {
+    "tatli": 5,
+    "ferah": 1,
+    "odunsu": 2,
+    "baharatli": 2
+  },
+
+  "mevsim": "Sonbahar / Kış",
+  "kalicilik": "8 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Beymen",
+      "fiyat": "13999 TL",
+      "link": "https://www.beymen.com/"
+    },
+    {
+      "site": "Sevil",
+      "fiyat": "13650 TL",
+      "link": "https://www.sevil.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD U118",
+      "benzerlik": 91
+    },
+    {
+      "isim": "Bargello 742",
+      "benzerlik": 89
+    },
+    {
+      "isim": "Zara Cherry Smoothie",
+      "benzerlik": 90
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Vişne", "Acı Badem"],
+    "orta": ["Kiraz Likörü", "Türk Gülü", "Yasemin"],
+    "alt": ["Tonka Fasulyesi", "Vanilya", "Sandal Ağacı"]
+  }
+},
+
+{
+  "id": 36,
+  "isim": "Tobacco Vanille",
+  "marka": "Tom Ford",
+  "cinsiyet": "Unisex",
+  "tur": "EDP",
+  "puan": 4.9,
+  "resim": "images/tobaccovanille.png",
+  "hissiyat":[
+    "☕ Kahveli",
+    "🍦 Vanilyalı",
+    "🍪 Kurabiye Gibi",
+    "🔥 Gizemli"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🌙 Akşam",
+    "🎉 Parti"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili": {
+    "tatli": 3,
+    "ferah": 1,
+    "odunsu": 3,
+    "baharatli": 5
+  },
+
+  "mevsim": "Sonbahar / Kış",
+  "kalicilik": "12+ Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Beymen",
+      "fiyat": "14599 TL",
+      "link": "https://www.beymen.com/"
+    },
+    {
+      "site": "Sevil",
+      "fiyat": "14250 TL",
+      "link": "https://www.sevil.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD U121",
+      "benzerlik": 92
+    },
+    {
+      "isim": "Bargello 748",
+      "benzerlik": 90
+    },
+    {
+      "isim": "Zara Rich Warm Addictive",
+      "benzerlik": 88
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Tütün Yaprağı", "Baharatlar"],
+    "orta": ["Tonka Fasulyesi", "Vanilya", "Kakao"],
+    "alt": ["Kuru Meyveler", "Odunsu Notalar"]
+  }
+},
+
+{
+  "id": 37,
+  "isim": "Hacivat",
+  "marka": "Nishane",
+  "cinsiyet": "Unisex",
+  "tur": "EDP",
+  "puan": 4.9,
+  "resim": "images/hacivat.png",
+  "hissiyat":[
+    "🌊 Deniz Esintisi",
+    "🌿 Doğal",
+    "💎 Lüks"
+],
+
+"kullanim":[
+    "🏢 Ofis",
+    "☀️ Günlük",
+    "✈️ Tatil"
+],
+
+"mevsimler":[
+    "🌸 İlkbahar",
+    "☀️ Yaz"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili": {
+    "tatli": 2,
+    "ferah": 5,
+    "odunsu": 4,
+    "baharatli": 1
+  },
+
+  "mevsim": "İlkbahar / Yaz",
+  "kalicilik": "10-12 Saat",
+
+  "fiyatlar": [
+    {
+      "site": "Beymen",
+      "fiyat": "10999 TL",
+      "link": "https://www.beymen.com/"
+    },
+    {
+      "site": "Sevil",
+      "fiyat": "10750 TL",
+      "link": "https://www.sevil.com.tr/"
+    }
+  ],
+
+  "muadiller": [
+    {
+      "isim": "MAD U130",
+      "benzerlik": 91
+    },
+    {
+      "isim": "Bargello 755",
+      "benzerlik": 89
+    },
+    {
+      "isim": "Zara Sunrise On The Red Sand Dunes",
+      "benzerlik": 84
+    }
+  ],
+
+  "notalar": {
+    "ust": ["Ananas", "Greyfurt", "Bergamot"],
+    "orta": ["Yasemin", "Sedir"],
+    "alt": ["Meşe Yosunu", "Odunsu Notalar"]
+  }
+}
+
+,
+{
+  "id": 38,
+  "isim": "Ultra Male",
+  "marka": "Jean Paul Gaultier",
+  "cinsiyet": "Erkek",
+  "tur": "EDT",
+  "puan": 4.9,
+  "resim": "images/ultramale.png",
+  "hissiyat":[
+    "🍦 Vanilyalı",
+    "🍪 Kurabiye Gibi",
+    "❤️ Baştan Çıkarıcı"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🎉 Parti",
+    "🌙 Akşam"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili":{
+    "tatli":5,
+    "ferah":2,
+    "odunsu":2,
+    "baharatli":4
+  },
+
+  "mevsim":"Sonbahar / Kış",
+  "kalicilik":"10 Saat",
+
+  "fiyatlar":[
+    {
+      "site":"Sephora",
+      "fiyat":"6399 TL",
+      "link":"https://www.sephora.com.tr/"
+    },
+    {
+      "site":"Boyner",
+      "fiyat":"6250 TL",
+      "link":"https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller":[
+    {"isim":"MAD E165","benzerlik":92},
+    {"isim":"Bargello 694","benzerlik":90},
+    {"isim":"Zara Warm Black","benzerlik":84}
+  ],
+
+  "notalar":{
+    "ust":["Armut","Lavanta","Bergamot"],
+    "orta":["Tarçın","Adaçayı"],
+    "alt":["Vanilya","Amber","Sedir"]
+  }
+},
+
+{
+  "id":39,
+  "isim":"Layton",
+  "marka":"Parfums de Marly",
+  "cinsiyet":"Erkek",
+  "tur":"EDP",
+  "puan":4.9,
+  "resim":"images/layton.png",
+  "hissiyat":[
+    "🍦 Vanilyalı",
+    "💎 Lüks",
+    "🌲 Orman Gibi"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🎉 Parti",
+    "🌙 Akşam"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili":{
+    "tatli":3,
+    "ferah":3,
+    "odunsu":4,
+    "baharatli":3
+  },
+
+  "mevsim":"4 Mevsim",
+  "kalicilik":"11 Saat",
+
+  "fiyatlar":[
+    {
+      "site":"Beymen",
+      "fiyat":"12499 TL",
+      "link":"https://www.beymen.com/"
+    },
+    {
+      "site":"Sevil",
+      "fiyat":"12150 TL",
+      "link":"https://www.sevil.com.tr/"
+    }
+  ],
+
+  "muadiller":[
+    {"isim":"MAD E173","benzerlik":92},
+    {"isim":"Bargello 717","benzerlik":90},
+    {"isim":"Zara Tobacco Collection","benzerlik":82}
+  ],
+
+  "notalar":{
+    "ust":["Elma","Lavanta","Bergamot"],
+    "orta":["Menekşe","Sardunya"],
+    "alt":["Vanilya","Kakule","Sandal Ağacı"]
+  }
+},
+
+{
+  "id":40,
+  "isim":"Mon Guerlain",
+  "marka":"Guerlain",
+  "cinsiyet":"Kadın",
+  "tur":"EDP",
+  "puan":4.9,
+  "resim":"images/monguerlain.png",
+  "hissiyat":[
+    "🍦 Vanilyalı",
+    "🌹 Çiçek Bahçesi",
+    "💎 Lüks",
+    "😌 Sakin"
+],
+
+"kullanim":[
+    "🏢 Ofis",
+    "❤️ Date",
+    "☀️ Günlük"
+],
+
+"mevsimler":[
+    "🌸 İlkbahar",
+    "🍂 Sonbahar",
+    "❄️ Kış"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili":{
+    "tatli":3,
+    "ferah":2,
+    "odunsu":2,
+    "baharatli":2
+  },
+
+  "mevsim":"4 Mevsim",
+  "kalicilik":"9 Saat",
+
+  "fiyatlar":[
+    {
+      "site":"Sephora",
+      "fiyat":"6999 TL",
+      "link":"https://www.sephora.com.tr/"
+    },
+    {
+      "site":"Boyner",
+      "fiyat":"6899 TL",
+      "link":"https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller":[
+    {"isim":"MAD W136","benzerlik":91},
+    {"isim":"Bargello 624","benzerlik":89},
+    {"isim":"Zara Golden Decade","benzerlik":87}
+  ],
+
+  "notalar":{
+    "ust":["Lavanta","Bergamot"],
+    "orta":["Sambac Yasemini","Süsen"],
+    "alt":["Vanilya","Sandal Ağacı","Kumarin"]
+  }
+},
+
+{
+  "id":41,
+  "isim":"Chance Eau Tendre",
+  "marka":"Chanel",
+  "cinsiyet":"Kadın",
+  "tur":"EDP",
+  "puan":4.8,
+  "resim":"images/chanceeautendre.png",
+  "hissiyat":[
+    "🍒 Meyvemsi",
+    "🌹 Çiçek Bahçesi",
+    "🧺 Temiz Çamaşır",
+    "💎 Lüks"
+],
+
+"kullanim":[
+    "☀️ Günlük",
+    "🏢 Ofis",
+    "❤️ Date"
+],
+
+"mevsimler":[
+    "🌸 İlkbahar",
+    "☀️ Yaz",
+    "🍂 Sonbahar"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili":{
+    "tatli":2,
+    "ferah":5,
+    "odunsu":1,
+    "baharatli":1
+  },
+
+  "mevsim":"İlkbahar / Yaz",
+  "kalicilik":"8 Saat",
+
+  "fiyatlar":[
+    {
+      "site":"Sephora",
+      "fiyat":"7399 TL",
+      "link":"https://www.sephora.com.tr/"
+    },
+    {
+      "site":"Boyner",
+      "fiyat":"7250 TL",
+      "link":"https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller":[
+    {"isim":"MAD W142","benzerlik":90},
+    {"isim":"Bargello 636","benzerlik":88},
+    {"isim":"Zara Applejuice","benzerlik":86}
+  ],
+
+  "notalar":{
+    "ust":["Greyfurt","Ayva"],
+    "orta":["Yasemin","Gül"],
+    "alt":["Misk"]
+  }
+}
+
+,
+{
+  "id":42,
+  "isim":"Gentle Fluidity Gold",
+  "marka":"Maison Francis Kurkdjian",
+  "cinsiyet":"Unisex",
+  "tur":"EDP",
+  "puan":4.9,
+  "resim":"images/fluiditygold.png",
+  "hissiyat":[
+    "🍦 Vanilyalı",
+    "💎 Lüks",
+    "🧺 Temiz Çamaşır",
+    "😌 Sakin"
+],
+
+"kullanim":[
+    "🏢 Ofis",
+    "❤️ Date",
+    "☀️ Günlük"
+],
+
+"mevsimler":[
+    "🌸 İlkbahar",
+    "🍂 Sonbahar",
+    "❄️ Kış"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili":{
+    "tatli":3,
+    "ferah":2,
+    "odunsu":2,
+    "baharatli":2
+  },
+
+  "mevsim":"4 Mevsim",
+  "kalicilik":"10 Saat",
+
+  "fiyatlar":[
+    {
+      "site":"Beymen",
+      "fiyat":"12999 TL",
+      "link":"https://www.beymen.com/"
+    },
+    {
+      "site":"Sevil",
+      "fiyat":"12750 TL",
+      "link":"https://www.sevil.com.tr/"
+    }
+  ],
+
+  "muadiller":[
+    {"isim":"MAD U138","benzerlik":91},
+    {"isim":"Bargello 761","benzerlik":89},
+    {"isim":"Zara Golden Decade","benzerlik":83}
+  ],
+
+  "notalar":{
+    "ust":["Ardıç Meyvesi","Kişniş"],
+    "orta":["Hindistan Cevizi","Misk"],
+    "alt":["Vanilya","Amber","Odunsu Notalar"]
+  }
+},
+
+{
+  "id":43,
+  "isim":"Aventus",
+  "marka":"Creed",
+  "cinsiyet":"Erkek",
+  "tur":"EDP",
+  "puan":5.0,
+  "resim":"images/aventus.png",
+  "hissiyat":[
+    "🌿 Doğal",
+    "💎 Lüks",
+    "🌊 Deniz Esintisi"
+],
+
+"kullanim":[
+    "🏢 Ofis",
+    "☀️ Günlük",
+    "❤️ Date"
+],
+
+"mevsimler":[
+    "🌸 İlkbahar",
+    "☀️ Yaz",
+    "🍂 Sonbahar"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili":{
+    "tatli":2,
+    "ferah":4,
+    "odunsu":5,
+    "baharatli":2
+  },
+
+  "mevsim":"4 Mevsim",
+  "kalicilik":"10 Saat",
+
+  "fiyatlar":[
+    {
+      "site":"Beymen",
+      "fiyat":"16999 TL",
+      "link":"https://www.beymen.com/"
+    },
+    {
+      "site":"Sevil",
+      "fiyat":"16650 TL",
+      "link":"https://www.sevil.com.tr/"
+    }
+  ],
+
+  "muadiller":[
+    {"isim":"MAD E201","benzerlik":92},
+    {"isim":"Bargello 780","benzerlik":90},
+    {"isim":"Zara Vibrant Leather","benzerlik":87}
+  ],
+
+  "notalar":{
+    "ust":["Ananas","Siyah Frenk Üzümü","Bergamot"],
+    "orta":["Huş Ağacı","Paçuli","Yasemin"],
+    "alt":["Meşe Yosunu","Ambergris","Vanilya"]
+  }
+},
+
+{
+  "id":44,
+  "isim":"Dior Homme Intense",
+  "marka":"Dior",
+  "cinsiyet":"Erkek",
+  "tur":"EDP",
+  "puan":4.9,
+  "resim":"images/hommeintense.png",
+  "hissiyat":[
+    "🌲 Orman Gibi",
+    "💎 Lüks",
+    "🔥 Gizemli"
+],
+
+"kullanim":[
+    "🏢 Ofis",
+    "❤️ Date",
+    "🌙 Akşam"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili":{
+    "tatli":2,
+    "ferah":1,
+    "odunsu":4,
+    "baharatli":2
+  },
+
+  "mevsim":"Sonbahar / Kış",
+  "kalicilik":"10 Saat",
+
+  "fiyatlar":[
+    {
+      "site":"Sephora",
+      "fiyat":"6999 TL",
+      "link":"https://www.sephora.com.tr/"
+    },
+    {
+      "site":"Boyner",
+      "fiyat":"6899 TL",
+      "link":"https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller":[
+    {"isim":"MAD E204","benzerlik":91},
+    {"isim":"Bargello 784","benzerlik":90},
+    {"isim":"Zara For Him Red Edition","benzerlik":82}
+  ],
+
+  "notalar":{
+    "ust":["Lavanta"],
+    "orta":["Süsen","Armut"],
+    "alt":["Vetiver","Sedir"]
+  }
+},
+
+{
+  "id":45,
+  "isim":"Gris Charnel",
+  "marka":"BDK Parfums",
+  "cinsiyet":"Unisex",
+  "tur":"EDP",
+  "puan":4.9,
+  "resim":"images/grischarnel.png",
+  "hissiyat":[
+    "☕ Kahveli",
+    "🌲 Orman Gibi",
+    "💎 Lüks"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🌙 Akşam",
+    "☀️ Günlük"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili":{
+    "tatli":2,
+    "ferah":2,
+    "odunsu":4,
+    "baharatli":3
+  },
+
+  "mevsim":"Sonbahar / Kış",
+  "kalicilik":"9 Saat",
+
+  "fiyatlar":[
+    {
+      "site":"Beymen",
+      "fiyat":"9999 TL",
+      "link":"https://www.beymen.com/"
+    },
+    {
+      "site":"Sevil",
+      "fiyat":"9750 TL",
+      "link":"https://www.sevil.com.tr/"
+    }
+  ],
+
+  "muadiller":[
+    {"isim":"MAD U145","benzerlik":90},
+    {"isim":"Bargello 768","benzerlik":88},
+    {"isim":"Zara Sand Desert At Sunset","benzerlik":84}
+  ],
+
+  "notalar":{
+    "ust":["İncir","Siyah Çay","Kakule"],
+    "orta":["Süsen","Vetiver"],
+    "alt":["Sandal Ağacı","Tonka Fasulyesi"]
+  }
+}
+
+,
+{
+  "id":46,
+  "isim":"Ani",
+  "marka":"Nishane",
+  "cinsiyet":"Unisex",
+  "tur":"EDP",
+  "puan":4.9,
+  "resim":"images/ani.png",
+  "hissiyat":[
+    "🍦 Vanilyalı",
+    "🌲 Orman Gibi",
+    "💎 Lüks"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🌙 Akşam",
+    "🎉 Parti"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış"
+],
+
+"butce":"luxury",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili":{
+    "tatli":3,
+    "ferah":2,
+    "odunsu":4,
+    "baharatli":3
+  },
+
+  "mevsim":"Sonbahar / Kış",
+  "kalicilik":"12 Saat",
+
+  "fiyatlar":[
+    {
+      "site":"Beymen",
+      "fiyat":"10999 TL",
+      "link":"https://www.beymen.com/"
+    },
+    {
+      "site":"Sevil",
+      "fiyat":"10750 TL",
+      "link":"https://www.sevil.com.tr/"
+    }
+  ],
+
+  "muadiller":[
+    {"isim":"MAD U151","benzerlik":91},
+    {"isim":"Bargello 772","benzerlik":89},
+    {"isim":"Zara Rich Warm Addictive","benzerlik":84}
+  ],
+
+  "notalar":{
+    "ust":["Bergamot","Zencefil","Yeşil Notalar"],
+    "orta":["Siyah Frenk Üzümü","Kakule","Türk Gülü"],
+    "alt":["Vanilya","Benzoin","Sedir","Ambergris"]
+  }
+},
+
+{
+  "id":47,
+  "isim":"L'Interdit",
+  "marka":"Givenchy",
+  "cinsiyet":"Kadın",
+  "tur":"EDP",
+  "puan":4.8,
+  "resim":"images/linterdit.png",
+  "hissiyat":[
+    "🌹 Çiçek Bahçesi",
+    "💎 Lüks",
+    "❤️ Baştan Çıkarıcı"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🏢 Ofis",
+    "🌙 Akşam"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış",
+    "🌸 İlkbahar"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili":{
+    "tatli":2,
+    "ferah":2,
+    "odunsu":2,
+    "baharatli":1
+  },
+
+  "mevsim":"4 Mevsim",
+  "kalicilik":"9 Saat",
+
+  "fiyatlar":[
+    {
+      "site":"Sephora",
+      "fiyat":"6899 TL",
+      "link":"https://www.sephora.com.tr/"
+    },
+    {
+      "site":"Boyner",
+      "fiyat":"6750 TL",
+      "link":"https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller":[
+    {"isim":"MAD W150","benzerlik":91},
+    {"isim":"Bargello 646","benzerlik":89},
+    {"isim":"Zara Deep Garden","benzerlik":85}
+  ],
+
+  "notalar":{
+    "ust":["Armut","Bergamot"],
+    "orta":["Sümbülteber","Portakal Çiçeği","Yasemin"],
+    "alt":["Paçuli","Vetiver","Vanilya"]
+  }
+},
+
+{
+  "id":48,
+  "isim":"Narciso Rodriguez For Her",
+  "marka":"Narciso Rodriguez",
+  "cinsiyet":"Kadın",
+  "tur":"EDP",
+  "puan":4.8,
+  "resim":"images/narcisorodriguezforher.png",
+  "hissiyat":[
+    "🧺 Temiz Çamaşır",
+    "🌹 Çiçek Bahçesi",
+    "💎 Lüks"
+],
+
+"kullanim":[
+    "🏢 Ofis",
+    "☀️ Günlük",
+    "❤️ Date"
+],
+
+"mevsimler":[
+    "🌸 İlkbahar",
+    "🍂 Sonbahar"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili":{
+    "tatli":2,
+    "ferah":2,
+    "odunsu":2,
+    "baharatli":1
+  },
+
+  "mevsim":"4 Mevsim",
+  "kalicilik":"8 Saat",
+
+  "fiyatlar":[
+    {
+      "site":"Sephora",
+      "fiyat":"6599 TL",
+      "link":"https://www.sephora.com.tr/"
+    },
+    {
+      "site":"Boyner",
+      "fiyat":"6450 TL",
+      "link":"https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller":[
+    {"isim":"MAD W154","benzerlik":90},
+    {"isim":"Bargello 651","benzerlik":88},
+    {"isim":"Zara Femme","benzerlik":82}
+  ],
+
+  "notalar":{
+    "ust":["Gül","Şeftali"],
+    "orta":["Misk","Amber"],
+    "alt":["Paçuli","Sandal Ağacı"]
+  }
+},
+
+{
+  "id":49,
+  "isim":"Crystal Noir",
+  "marka":"Versace",
+  "cinsiyet":"Kadın",
+  "tur":"EDP",
+  "puan":4.8,
+  "resim":"images/crystalnoir.png",
+  "hissiyat":[
+    "🍦 Vanilyalı",
+    "🌲 Orman Gibi",
+    "🔥 Gizemli"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🌙 Akşam",
+    "🎉 Parti"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili":{
+    "tatli":2,
+    "ferah":1,
+    "odunsu":3,
+    "baharatli":3
+  },
+
+  "mevsim":"Sonbahar / Kış",
+  "kalicilik":"9 Saat",
+
+  "fiyatlar":[
+    {
+      "site":"Sephora",
+      "fiyat":"6199 TL",
+      "link":"https://www.sephora.com.tr/"
+    },
+    {
+      "site":"Boyner",
+      "fiyat":"6099 TL",
+      "link":"https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller":[
+    {"isim":"MAD W161","benzerlik":91},
+    {"isim":"Bargello 662","benzerlik":89},
+    {"isim":"Zara Gardenia","benzerlik":86}
+  ],
+
+  "notalar":{
+    "ust":["Karabiber","Zencefil","Kakule"],
+    "orta":["Gardenya","Şakayık","Portakal Çiçeği"],
+    "alt":["Sandal Ağacı","Amber","Misk"]
+  }
+}
+
+,
+{
+  "id":50,
+  "isim":"Eros EDP",
+  "marka":"Versace",
+  "cinsiyet":"Erkek",
+  "tur":"EDP",
+  "puan":4.8,
+  "resim":"images/eros.png",
+  "hissiyat":[
+    "🌊 Deniz Esintisi",
+    "🍦 Vanilyalı",
+    "❤️ Baştan Çıkarıcı"
+],
+
+"kullanim":[
+    "☀️ Günlük",
+    "❤️ Date",
+    "🎉 Parti"
+],
+
+"mevsimler":[
+    "🌸 İlkbahar",
+    "☀️ Yaz",
+    "🍂 Sonbahar"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"yüksek",
+
+  "kokuProfili":{
+    "tatli":3,
+    "ferah":4,
+    "odunsu":3,
+    "baharatli":2
+  },
+
+  "mevsim":"4 Mevsim",
+  "kalicilik":"9 Saat",
+
+  "fiyatlar":[
+    {
+      "site":"Sephora",
+      "fiyat":"6199 TL",
+      "link":"https://www.sephora.com.tr/"
+    },
+    {
+      "site":"Boyner",
+      "fiyat":"6099 TL",
+      "link":"https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller":[
+    {
+      "isim":"MAD E212",
+      "benzerlik":91
+    },
+    {
+      "isim":"Bargello 792",
+      "benzerlik":89
+    },
+    {
+      "isim":"Zara Vibrant Leather",
+      "benzerlik":83
+    }
+  ],
+
+  "notalar":{
+    "ust":["Nane","Limon","Mandalina"],
+    "orta":["Adaçayı","Sardunya","Amber"],
+    "alt":["Vanilya","Sandal Ağacı","Sedir","Paçuli"]
+  }
+},
+
+{
+  "id":51,
+  "isim":"Scandal Le Parfum",
+  "marka":"Jean Paul Gaultier",
+  "cinsiyet":"Kadın",
+  "tur":"Parfum",
+  "puan":4.9,
+  "resim":"images/scandalleparfum.png",
+  "hissiyat":[
+    "🍪 Kurabiye Gibi",
+    "🍦 Vanilyalı",
+    "❤️ Baştan Çıkarıcı",
+    "💎 Lüks"
+],
+
+"kullanim":[
+    "❤️ Date",
+    "🎉 Parti",
+    "🌙 Akşam"
+],
+
+"mevsimler":[
+    "🍂 Sonbahar",
+    "❄️ Kış"
+],
+
+"butce":"premium",
+
+"kalicilikSeviyesi":"çok yüksek",
+
+  "kokuProfili":{
+    "tatli":4,
+    "ferah":1,
+    "odunsu":2,
+    "baharatli":2
+  },
+
+  "mevsim":"Sonbahar / Kış",
+  "kalicilik":"10-12 Saat",
+
+  "fiyatlar":[
+    {
+      "site":"Sephora",
+      "fiyat":"7099 TL",
+      "link":"https://www.sephora.com.tr/"
+    },
+    {
+      "site":"Boyner",
+      "fiyat":"6950 TL",
+      "link":"https://www.boyner.com.tr/"
+    }
+  ],
+
+  "muadiller":[
+    {
+      "isim":"MAD J102",
+      "benzerlik":92
+    },
+    {
+      "isim":"Bargello 675",
+      "benzerlik":90
+    },
+    {
+      "isim":"Zara Red Temptation",
+      "benzerlik":84
+    }
+  ],
+
+  "notalar":{
+    "ust":["Yasemin"],
+    "orta":["Karamel","Tuz"],
+    "alt":["Vanilya"]
+  }
+}
+
+
+  
+]
+

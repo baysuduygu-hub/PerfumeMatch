@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PerfumeMatch</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">
+
+            <span>🌸</span>
+
+            <h2>PerfumeMatch</h2>
+
+        </div>
+
+        <div class="search">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Parfüm Ara...">
+                
+
+        </div>
+        <button id="assistantBtn" class="assistantBtn">
+    ✨ Koku Asistanı
+</button>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <h1>
+
+            Doğru Parfümü <span>Keşfet.</span>
+
+        </h1>
+
+        <p>
+
+            Parfümleri karşılaştır, muadillerini bul ve en uygun fiyatı keşfet.
+
+        </p>
+
+    </section>
+
+    <!-- İSTATİSTİKLER -->
+
+<section class="stats">
+
+    <div class="statCard">
+
+        <h2>10+</h2>
+
+        <p>🧴 Parfüm</p>
+
+    </div>
+
+    <div class="statCard">
+
+        <h2>20+</h2>
+
+        <p>🌸 Muadil</p>
+
+    </div>
+
+    <div class="statCard">
+
+        <h2>30+</h2>
+
+        <p>💰 Fiyat</p>
+
+    </div>
+
+</section>
+
+    <!-- FİLTRELER -->
+
+    <section class="filters">
+
+    <button class="filterBtn active" data-filter="all">
+        Hepsi
+    </button>
+
+    <button class="filterBtn" data-filter="Kadın">
+        👩 Kadın
+    </button>
+
+    <button class="filterBtn" data-filter="Erkek">
+        👨 Erkek
+    </button>
+
+    <button class="filterBtn" data-filter="Unisex">
+        👤 Unisex
+    </button>
+    <button id="favoriteBtn" class="favoriteBtn">
+    ❤️ Favoriler
+</button>
+
+</section>
+
+
+
+    <!-- PARFÜM KARTLARI -->
+
+    <section class="cards" id="cardContainer">
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footerLogo">
+
+        🌸 <span>PerfumeMatch</span>
+
+    </div>
+
+    <p>
+
+        Parfüm karşılaştırma, fiyat analizi ve muadil önerileri sunan web platformu.
+
+    </p>
+
+    <small>
+
+        © 2026 Duygu Baysu | Tüm Hakları Saklıdır.
+
+    </small>
+
+</footer>
+
+
+
+<div class="assistantModal" id="assistantModal">
+
+    <div class="assistantBox">
+
+        <span id="closeAssistant" class="closeAssistant">✕</span>
+
+        <div class="progressBar">
+
+    <div class="step active">1</div>
+    <div class="line"></div>
+
+    <div class="step">2</div>
+    <div class="line"></div>
+
+    <div class="step">3</div>
+    <div class="line"></div>
+
+    <div class="step">4</div>
+    <div class="line"></div>
+
+    <div class="step">5</div>
+    <div class="line"></div>
+
+    <div class="step">6</div>
+
+</div>
+
+
+
+        <div id="stepTitle">
+
+    <h2>✨ Koku Asistanı</h2>
+
+    <p>Nasıl kokmak istiyorsun?</p>
+
+</div>
+
+        <div class="notes">
+
+    <div class="feelingCard">
+        <div class="emoji">🍪</div>
+        <h3>Kurabiye Gibi</h3>
+        <p>Vanilya • Karamel</p>
+    </div>
+
+    <div class="feelingCard">
+        <div class="emoji">🧺</div>
+        <h3>Temiz Çamaşır</h3>
+        <p>Misk • Pudra</p>
+    </div>
+
+    <div class="feelingCard">
+        <div class="emoji">🛁</div>
+        <h3>Yeni Duş Almış</h3>
+        <p>Sabunsu • Ferah</p>
+    </div>
+
+    <div class="feelingCard">
+        <div class="emoji">🍒</div>
+        <h3>Meyvemsi</h3>
+        <p>Kiraz • Şeftali</p>
+    </div>
+
+    <div class="feelingCard">
+        <div class="emoji">🌹</div>
+        <h3>Çiçek Bahçesi</h3>
+        <p>Gül • Yasemin</p>
+    </div>
+
+    <div class="feelingCard">
+        <div class="emoji">🌊</div>
+        <h3>Deniz Esintisi</h3>
+        <p>Ferah • Narenciye</p>
+    </div>
+
+    <div class="feelingCard">
+        <div class="emoji">🌲</div>
+        <h3>Orman Gibi</h3>
+        <p>Odunsu • Vetiver</p>
+    </div>
+
+    <div class="feelingCard">
+        <div class="emoji">💎</div>
+        <h3>Lüks</h3>
+        <p>Amber • Misk</p>
+    </div>
+
+</div>
+
+        
+
+        <button class="nextStep">
+            İleri →
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+
+
+</body>
+
+</html>

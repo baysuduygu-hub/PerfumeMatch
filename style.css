@@ -1,0 +1,1428 @@
+/* ===========================
+   GENEL AYARLAR
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#0b0b0b;
+
+    color:white;
+
+    min-height:100vh;
+
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+
+    width:90%;
+
+    margin:35px auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+.logo span{
+
+    font-size:30px;
+
+}
+
+.logo h2{
+
+    color:#d4af37;
+
+    font-size:34px;
+
+    font-weight:700;
+
+}
+
+.search{
+
+    width:500px;
+
+}
+
+.search input{
+
+    width:100%;
+
+    padding:18px 25px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:50px;
+
+    background:#222;
+
+    color:white;
+
+    font-size:17px;
+
+    transition:.35s;
+
+}
+
+.search input:focus{
+
+    box-shadow:0 0 20px rgba(212,175,55,.45);
+
+}
+
+.search input::placeholder{
+
+    color:#b5b5b5;
+
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+
+    width:90%;
+
+    margin:auto;
+
+    text-align:center;
+
+    margin-top:40px;
+
+    margin-bottom:55px;
+
+}
+
+.hero h1{
+
+    font-size:58px;
+
+    margin-bottom:15px;
+
+}
+
+.hero span{
+
+    color:#d4af37;
+
+}
+
+.hero p{
+
+    color:#b7b7b7;
+
+    font-size:18px;
+
+}
+
+/* ===========================
+   FİLTRELER
+=========================== */
+
+.filters{
+
+    width:90%;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:18px;
+
+    margin-bottom:45px;
+
+}
+
+.filters button{
+
+    padding:13px 28px;
+
+    border:none;
+
+    border-radius:35px;
+
+    background:#1a1a1a;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-size:15px;
+
+}
+
+.filters button:hover{
+
+    background:#d4af37;
+
+    color:black;
+
+}
+
+.filters .active{
+
+    background:#d4af37;
+
+    color:black;
+
+}
+
+/* ===========================
+   KARTLAR
+=========================== */
+
+.cards{
+
+    width:90%;
+
+    margin:40px auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(290px,1fr));
+
+    gap:35px;
+
+}
+
+.card{
+
+
+    background:#171717;
+
+    border-radius:35px;
+
+    padding:28px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    transition:.4s;
+
+    border:1px solid rgba(255,255,255,.05);
+
+    min-height: 620px;
+
+display: flex;
+
+flex-direction: column;
+
+justify-content: space-between;
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px);
+
+    border:1px solid #d4af37;
+
+    box-shadow:0 15px 40px rgba(212,175,55,.18);
+
+}
+
+/* Favori */
+
+.favorite{
+
+    position:absolute;
+
+    top:22px;
+
+    right:22px;
+
+    font-size:24px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.favorite:hover{
+
+    transform:scale(1.25);
+
+}
+
+/* Görsel */
+
+.card img{
+
+    width:190px;
+
+    height:220px;
+
+    object-fit:contain;
+
+    display:block;
+
+    margin:15px auto;
+
+    transition:.4s;
+
+}
+
+.card:hover img{
+
+    transform:scale(1.08) rotate(-2deg);
+
+}
+
+/* Başlık */
+
+.card h2{
+
+    text-align:center;
+
+    margin-top:15px;
+
+    font-size:24px;
+
+}
+
+.card h3{
+
+    text-align:center;
+
+    margin-top:6px;
+
+    color:#d4af37;
+
+    font-weight:400;
+
+}
+
+/* Badge */
+
+.badges{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:12px;
+
+    margin-top:18px;
+
+}
+
+.badges span{
+
+    background:#242424;
+
+    padding:8px 15px;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+}
+
+/* Puan */
+
+.rating{
+
+    margin-top:18px;
+
+    text-align:center;
+
+    color:#ffd54f;
+
+    font-size:20px;
+
+    font-weight:600;
+
+}
+
+/* ===========================
+   KOKU PROFİLİ
+=========================== */
+
+.profile{
+
+    margin-top:22px;
+
+}
+
+.profile p{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin:10px 0;
+
+    color:#dadada;
+
+    font-size:14px;
+
+}
+
+.profile span{
+
+    color:#d4af37;
+
+    letter-spacing:2px;
+
+}
+
+/* ===========================
+   BUTON
+=========================== */
+
+.detailBtn{
+
+    width:100%;
+
+    margin-top:28px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:#d4af37;
+
+    color:black;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.detailBtn:hover{
+
+    background:white;
+
+    transform:scale(1.02);
+
+}
+
+/* ===========================
+   PREMIUM IŞIK EFEKTİ
+=========================== */
+
+.card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:280px;
+
+    height:280px;
+
+    background:radial-gradient(circle,#d4af3730,transparent 70%);
+
+    top:-120px;
+
+    left:-120px;
+
+    opacity:0;
+
+    transition:.5s;
+
+}
+
+.card:hover::before{
+
+    opacity:1;
+
+}
+
+/* Cam efekti */
+
+.card{
+
+    backdrop-filter:blur(12px);
+
+}
+
+/* Kartın üstünde ince altın çizgi */
+
+.card::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:3px;
+
+    background:linear-gradient(90deg,#d4af37,#ffe082,#d4af37);
+
+    opacity:0;
+
+    transition:.4s;
+
+}
+
+.card:hover::after{
+
+    opacity:1;
+
+}
+
+.favorite{
+
+    user-select:none;
+
+}
+
+.favorite:hover{
+
+    animation:heart .4s;
+
+}
+
+@keyframes heart{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.35);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+.detailBtn{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.detailBtn::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(255,255,255,.3);
+
+    transform:skewX(-30deg);
+
+    transition:.5s;
+
+}
+
+.detailBtn:hover::before{
+
+    left:130%;
+
+}
+
+/*=========================
+DETAY SAYFASI
+==========================*/
+
+.detailHeader{
+
+    width:90%;
+
+    margin:35px auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.detailHeader h1{
+
+    color:#d4af37;
+
+}
+
+.backButton{
+
+    text-decoration:none;
+
+    color:white;
+
+    background:#222;
+
+    padding:12px 22px;
+
+    border-radius:15px;
+
+    transition:.3s;
+
+}
+
+.backButton:hover{
+
+    background:#d4af37;
+
+    color:black;
+
+}
+
+.detailContainer{
+
+    width:90%;
+
+    margin:40px auto;
+
+    display:grid;
+
+    grid-template-columns:1.2fr .8fr 1.5fr;
+
+    gap:35px;
+
+}
+
+.detailImage{
+
+    background:#171717;
+
+    border-radius:30px;
+
+    padding:30px;
+
+    text-align:center;
+
+}
+
+.detailImage img{
+
+    width:300px;
+
+    height:350px;
+
+    object-fit:contain;
+
+}
+
+.detailImage h2{
+
+    margin-top:25px;
+
+    font-size:30px;
+
+}
+
+.detailImage h3{
+
+    color:#d4af37;
+
+    margin-top:10px;
+
+}
+
+.detailMenu{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.detailMenu button{
+
+    padding:20px;
+
+    border:none;
+
+    border-radius:20px;
+
+    background:#1d1d1d;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.detailMenu button:hover{
+
+    background:#d4af37;
+
+    color:black;
+
+}
+
+.detailMenu .active{
+
+    background:#d4af37;
+
+    color:black;
+
+}
+
+.detailContent{
+
+    background:#171717;
+
+    border-radius:30px;
+
+    padding:35px;
+
+    min-height:520px;
+
+    font-size:18px;
+
+}
+
+.infoCard{
+
+    background:#232323;
+
+    padding:15px;
+
+    border-radius:20px;
+
+    margin-bottom:15px;
+
+}
+
+.infoCard:hover{
+
+    transform:translateX(8px);
+
+    border-left:5px solid #d4af37;
+
+}
+
+.infoCard h3{
+
+    color:#d4af37;
+
+    margin-bottom:10px;
+
+}
+
+.favorite{
+
+    transition:.25s;
+
+    cursor:pointer;
+
+}
+
+.favorite:hover{
+
+    transform:scale(1.3);
+
+}
+
+.favorite:active{
+
+    transform:scale(.8);
+
+}
+
+.priceButton{
+
+display:inline-block;
+
+margin-top:18px;
+
+padding:12px 22px;
+
+background:#d4af37;
+
+color:black;
+
+font-weight:600;
+
+border-radius:15px;
+
+text-decoration:none;
+
+transition:.3s;
+
+}
+
+.priceButton:hover{
+
+transform:translateY(-3px);
+
+background:white;
+
+}
+
+/*==========================
+İSTATİSTİKLER
+===========================*/
+
+.stats{
+
+    width:90%;
+
+    margin:40px auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+}
+
+.statCard{
+
+    width:180px;
+
+    background:#181818;
+
+    border-radius:25px;
+
+    padding:28px;
+
+    text-align:center;
+
+    transition:.35s;
+
+    border:1px solid rgba(255,255,255,.05);
+
+}
+
+.statCard:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 0 30px rgba(212,175,55,.25);
+
+}
+
+.statCard h2{
+
+    color:#d4af37;
+
+    font-size:38px;
+
+    margin-bottom:10px;
+
+}
+
+.statCard p{
+
+    color:white;
+
+    font-size:18px;
+
+}
+
+/*==========================
+MUADİL ÇUBUĞU
+===========================*/
+
+.progress{
+
+    width:100%;
+
+    height:12px;
+
+    background:#2a2a2a;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    margin:18px 0;
+
+}
+
+.progressFill{
+
+    height:100%;
+
+    background:linear-gradient(90deg,#d4af37,#ffd54f);
+
+    border-radius:30px;
+    transition: .5s;
+
+}
+
+.perfumeInfo{
+
+    margin-top:25px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+    color:#ddd;
+
+    font-size:16px;
+
+}
+
+.perfumeInfo div{
+
+    background:#202020;
+
+    padding:12px;
+
+    border-radius:12px;
+
+    border:1px solid rgba(255,255,255,.05);
+
+}
+
+/*=========================
+BENZER PARFÜMLER
+=========================*/
+
+.relatedSection{
+
+    width:90%;
+
+    max-width:1300px;
+
+    margin:70px auto;
+
+}
+
+.relatedSection h2{
+
+    color:white;
+
+    margin-bottom:30px;
+
+}
+
+.relatedContainer{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+}
+
+.relatedCard{
+
+    background:#171717;
+
+    border-radius:25px;
+
+    padding:20px;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.relatedCard:hover{
+
+    transform:translateY(-8px);
+
+    border:1px solid #d4af37;
+
+}
+
+.relatedCard img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:contain;
+
+}
+
+.relatedCard h3{
+
+    color:white;
+
+    margin-top:15px;
+
+}
+
+.relatedCard p{
+
+    color:#d4af37;
+
+}
+
+/*=========================
+MUADİL LOGOLARI
+=========================*/
+
+.dupeHeader{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    margin-bottom:15px;
+
+}
+
+.dupeLogo{
+
+    width:42px;
+
+    height:42px;
+
+    object-fit:contain;
+
+    flex-shrink:0;
+
+}
+
+.dupeName{
+
+    margin:0;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    color:#fff;
+
+    line-height:1.2;
+
+}
+
+.progress{
+
+    width:100%;
+
+    height:10px;
+
+    background:#2a2a2a;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    margin:15px 0;
+
+}
+
+.progressFill{
+
+    height:100%;
+
+    background:linear-gradient(90deg,#d4af37,#ffd54f);
+
+    border-radius:30px;
+
+}
+
+/*=========================
+FOOTER
+=========================*/
+
+footer{
+
+    background:#111;
+
+    padding:40px 20px;
+
+    margin-top:80px;
+
+    text-align:center;
+
+    color:white;
+
+}
+
+.footerLogo{
+
+    font-size:30px;
+
+    font-weight:700;
+
+    color:#d4af37;
+
+    margin-bottom:15px;
+
+}
+
+.footerLogo span{
+
+    color:white;
+
+}
+
+footer p{
+
+    color:#bdbdbd;
+
+    font-size:17px;
+
+    margin-bottom:15px;
+
+}
+
+footer small{
+
+    color:#888;
+
+}
+
+.favoriteBtn{
+
+    background:#1f1f1f;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 22px;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.favoriteBtn:hover{
+
+    background:#d4af37;
+
+    color:#111;
+
+}
+
+.favoriteBtn.active{
+
+    background:#ff4d6d;
+
+    color:white;
+
+}
+
+
+
+.assistantBtn{
+
+    padding:14px 24px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:#d4af37;
+
+    color:#111;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.assistantBtn:hover{
+
+    transform:translateY(-2px);
+
+}
+
+.assistantModal{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.75);
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:999;
+
+}
+
+.assistantBox{
+
+    width:600px;
+
+    max-width:92%;
+
+    background:#1a1a1a;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    position:relative;
+
+}
+
+.closeAssistant{
+
+    position:absolute;
+
+    right:25px;
+
+    top:20px;
+
+    cursor:pointer;
+
+    font-size:22px;
+
+}
+
+.notes{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:14px;
+
+}
+
+.feelingCard{
+
+    padding:18px;
+    border-radius:18px;
+
+}
+
+.feelingCard:hover{
+
+    transform:translateY(-6px);
+
+    border-color:#d4af37;
+
+}
+
+.feelingCard.active{
+
+    border:2px solid #d4af37;
+
+    background:#2a2413;
+
+    box-shadow:0 0 18px rgba(212,175,55,.35);
+
+    transform:scale(1.03);
+
+}
+
+.emoji{
+
+    font-size:28px;
+
+    margin-bottom:8px;
+
+}
+
+.feelingCard h3{
+
+    margin-bottom:8px;
+
+    font-size:16px;
+
+}
+
+.feelingCard p{
+
+    color:#b8b8b8;
+
+    font-size:12px;
+
+}
+
+
+
+.noteBtn{
+
+    width:180px;
+
+    height:75px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:#232323;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.noteBtn:hover{
+
+    transform:translateY(-4px);
+
+    background:#d4af37;
+
+    color:black;
+
+}
+
+.noteBtn.active{
+
+    background:#d4af37;
+
+    color:black;
+
+}
+
+.nextStep{
+
+    margin-left:auto;
+
+    display: block;
+
+    width:170px;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#d4af37;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+}
+
+.progressBar{
+
+    display:flex;
+
+    align-items:center;
+
+    margin:30px 0 40px;
+
+}
+
+.step{
+
+    width:38px;
+
+    height:38px;
+
+    border-radius:50%;
+
+    background:#333;
+
+    color:white;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-weight:600;
+
+}
+
+.step.active{
+
+    background:#d4af37;
+
+    color:black;
+
+}
+
+.line{
+
+    flex:1;
+
+    height:2px;
+
+    background:#333;
+
+}

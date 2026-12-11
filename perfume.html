@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Parfüm Detayı</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header class="detailHeader">
+
+    <a href="index.html" class="backButton">
+        ← Ana Sayfa
+    </a>
+
+    <h1>PerfumeMatch</h1>
+
+</header>
+
+<section class="detailContainer">
+
+    <!-- SOL TARAF -->
+
+    <div class="detailImage">
+
+        <img id="perfumeImage" src="" alt="">
+
+        <h2 id="perfumeName"></h2>
+
+        <h3 id="perfumeBrand"></h3>
+
+        <div id="perfumeInfo" class="perfumeInfo"></div>
+
+    </div>
+
+    <!-- SAĞ TARAF -->
+
+    <div class="detailMenu">
+
+        <button class="tab active" data-tab="prices">
+            💰 Fiyatlar
+        </button>
+
+        <button class="tab" data-tab="dupes">
+            🌸 Muadiller
+        </button>
+
+        <button class="tab" data-tab="notes">
+            🧪 Notalar
+        </button>
+
+    </div>
+
+    <!-- İÇERİK -->
+
+    <div class="detailContent" id="detailContent">
+
+    </div>
+
+</section>
+
+<section class="relatedSection">
+
+    <h2>Bunları da Beğenebilirsin ✨</h2>
+
+    <div id="relatedContainer" class="relatedContainer"></div>
+
+</section>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
